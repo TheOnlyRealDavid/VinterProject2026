@@ -8,6 +8,19 @@ Battle testbattle = new Battle(player, goblin);
 
 testbattle.StartBattle();
 
-Console.ReadLine();
 
+Battle testbattle2 = new Battle(player, goblin);
+
+testbattle2.StartBattle();
+
+
+Battle testbattle3 = new Battle(player, goblin);
+testbattle3.StartBattle();
+
+
+Battle testbattle4 = new Battle(player, goblin);
+testbattle4.StartBattle();
+
+Console.WriteLine($"levels {player.level}");
+Console.ReadLine();
 

@@ -14,14 +14,25 @@ public class Player : Character
         Experince = 0;
     }
 
-    public void GainExperience()
+    public void GainExperience(int amount)
     {
-        
+        Experince += amount;
+
+        Console.WriteLine($"You gained {amount} of exp!!!");
+
+        if(Experince >= level * 100)
+        {
+            LevelUp(); // när spelaren har tillräkligt med exp så körs levelup
+        }
     }
 
     public void LevelUp()
     {
-        
+        level ++;
+        Stamina += 20;
+        Damage += 5;
+
+        Console.WriteLine($"You are level: {level}");
     }
 
 }
