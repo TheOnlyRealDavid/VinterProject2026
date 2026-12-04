@@ -10,6 +10,7 @@ public class Character
     public int Damage;
     public int AttackSpeed;
     public int AttackRange;
+    public int Distance = 3; // avständåt mellan karakräterna
 
 
     public Character(string name, int stamina, int damage, int attackspeed, int attackrange) // en konstruktor som ska lagra Name i name osv för att det ska vara lättare när jag skapae en charaktär
@@ -23,9 +24,18 @@ public class Character
 
     public void Attack(Character target) //Här låter vi våran character att kunna attakera en anna character
     {
-        Console.WriteLine($"{Name} ATTACKS {target.Name}");
+        if(AttackRange >= Distance)
+        {
+            Console.WriteLine($"{Name} ATTACKS {target.Name}");
 
-        target.TakeDamage(Damage);
+            target.TakeDamage(Damage);
+        }
+        else
+        {
+            Console.WriteLine($"{Name} is to far Away!!!");
+            Console.ReadLine();
+            Console.Clear();
+        }
     }
 
     public void TakeDamage(int damage) // en metod som ska se till att charactärer ctar skada
@@ -38,6 +48,8 @@ public class Character
         }
 
         Console.WriteLine($"{Name} HAS {Stamina} STAMINA LEFT!!!");
+        Console.ReadLine();
+        Console.Clear();
     }
 
     public bool IsALive() //håller koll så charactern är levande
