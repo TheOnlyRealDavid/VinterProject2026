@@ -48,8 +48,6 @@ public class Character
         }
 
         Console.WriteLine($"{Name} HAS {Stamina} STAMINA LEFT!!!");
-        Console.ReadLine();
-        Console.Clear();
     }
 
     public bool IsALive() //håller koll så charactern är levande

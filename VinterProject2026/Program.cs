@@ -1,6 +1,6 @@
 ﻿using VinterProject2026;
 
-Player player = new Player("Knight", 50, 15, 5, 5); // namnet är Knight, har 50 stamina, 15 i damage, 5 i attackspeed och attackrange
+Player player = new Player("Knight", 50, 15, 2, 10); // namnet är Knight, har 50 stamina, 15 i damage, attackspeed och attackrange
 
 Enemy enemy1 = new Enemy("UrukHai", 100, 5, 3, 5, 50); // alla stats har samma plats förutom den sista som är antalet exp som urukhi ger när den dör
 
@@ -25,9 +25,5 @@ Console.Clear();
 
 while(player.IsALive() && enemy1.IsALive())
 {
-    
     battle.StartBattle();
 }
-
-
-//note jag vill fixa så attackrange och attackspeed har en betyelse nästa lektio

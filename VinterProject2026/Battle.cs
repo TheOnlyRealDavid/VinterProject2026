@@ -16,8 +16,6 @@ public class Battle
     public void StartBattle()
     {
         Console.WriteLine($"{Player.Name} VS {Enemy.Name}!");
-        Console.ReadLine(); // jag har märkt att jag aldrig skrev consolereadline under några av mina writelines därför det aldrig fungerade i program.cs
-        Console.Clear();
 
         while(Player.IsALive() && Enemy.IsALive()) // håller koll så att det spelet spelas så länge båda är vid liv
         {
@@ -42,7 +40,7 @@ public class Battle
                 Player.Attack(Enemy);
             }
 
-            Console.WriteLine("Press any button to continue");
+            Console.WriteLine("Press any button to continue"); 
             Console.ReadLine();
             Console.Clear();
         }
@@ -54,8 +52,6 @@ public class Battle
     {
 
         Console.WriteLine("----=== END BATTLE ===----");
-        Console.ReadLine();
-        Console.Clear();
 
         if(Player.IsALive())
         {
